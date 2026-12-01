@@ -51,6 +51,10 @@
 | 💃 TriodAnce 🔒 | Website for a dance & fitness studio with a booking form that sends requests straight to Telegram | HTML · CSS · JS · PHP · Nginx |
 | 🚛 Crew Schedule 🔒 | Rotation schedule for truck crews (8/4 weeks), security-hardened and served via Nginx behind Cloudflare | Nginx · Cloudflare · JS |
 | 🚛 Driver Pay 🔒 | Offline Android app for drivers: shifts, pay, deductions and documents, data encrypted on the phone, no ads. [Privacy policy](https://worksonmyserver.github.io/driver-pay-privacy/) | Capacitor · JavaScript · Kotlin |
+| 📷 Family Album 🔒 | Private, fully local photo & video manager for Linux: tags, local face recognition, duplicates, map, export | Python · PyQt6 |
+| 🧾 ARV test helper 🔒 | Userscript for the ARV KET tests site: question grid, answer statuses, flag and mistake log. Changes only your browser view | JavaScript · Userscript |
+| 🚚 CargoGo support bot 🔒 | Telegram bot that answers drivers' questions from the cargoGO knowledge base (RAG: Gemini + sqlite-vec) | Python · Gemini · Telegram API |
+| 📊 Polish carrier reviews analysis 🔒 | Analysis of ~5000 driver reviews about Polish transport companies: which carriers suit paired crews | Python · web scraping · data analysis |
 
 ## 📊 GitHub stats
 
