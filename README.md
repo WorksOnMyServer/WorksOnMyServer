@@ -50,6 +50,7 @@
 | 🇪🇸 [Spanish Learning Bot](https://github.com/WorksOnMyServer/-spanish_fro_ua) | Telegram bot that helps learn Spanish: daily words, grammar rules, quizzes and audio | Python · Telegram API · Ubuntu |
 | 💃 TriodAnce 🔒 | Website for a dance & fitness studio with a booking form that sends requests straight to Telegram | HTML · CSS · JS · PHP · Nginx |
 | 🚛 Crew Schedule 🔒 | Rotation schedule for truck crews (8/4 weeks), security-hardened and served via Nginx behind Cloudflare | Nginx · Cloudflare · JS |
+| 🚛 Driver Pay 🔒 | Offline Android app for drivers: shifts, pay, deductions and documents, data encrypted on the phone, no ads. [Privacy policy](https://worksonmyserver.github.io/driver-pay-privacy/) | Capacitor · JavaScript · Kotlin |
 
 ## 📊 GitHub stats
 
